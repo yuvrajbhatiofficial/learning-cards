@@ -1,0 +1,11 @@
+{
+  "format": "learning-cards-deck",
+  "version": 1,
+  "deck": { "name": "Example deck", "description": "Shows the JSON format.", "color": "#5856d6" },
+  "cards": [
+    { "front": "Capital of Japan", "back": "Tokyo", "note": "", "tags": "asia" },
+    { "front": "Capital of Kenya", "back": "Nairobi", "note": "", "tags": "africa" },
+    { "front": "Capital of Canada", "back": "Ottawa", "note": "Not Toronto.", "tags": "americas" },
+    { "front": "Capital of Australia", "back": "Canberra", "note": "Not Sydney.", "tags": "oceania" }
+  ]
+}
